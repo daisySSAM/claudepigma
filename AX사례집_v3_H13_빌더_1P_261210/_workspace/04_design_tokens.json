@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "name": "AX 사례집 v3 디자인 토큰 (1페이지판)",
+    "unit": "pt (Figma px 1:1)",
+    "source": "01_story_structure.md, 02_info_design.md, slide-layout-patterns(인쇄 환산)",
+    "note": "primary는 에이블런 브랜드 컬러 미제공으로 임시값 — 확인 필요"
+  },
+  "page": {
+    "width": 595,
+    "height": 842,
+    "bleed": 9
+  },
+  "grid": {
+    "columns": 12,
+    "gutter": 10,
+    "margin": {
+      "top": 56,
+      "bottom": 56,
+      "x": 50
+    },
+    "contentWidth": 495,
+    "baseline": 4,
+    "runningHeadY": 26,
+    "runningRuleY": 40,
+    "folioY": 808
+  },
+  "frameLayout": {
+    "pageSpacing": 36,
+    "rowSpacing": 120,
+    "perRow": 8,
+    "offsetFromExisting": 200
+  },
+  "color": {
+    "paper": "#FFFFFF",
+    "ink": "#1A1D24",
+    "body": "#4F5563",
+    "muted": "#8A909C",
+    "line": "#E3E6EB",
+    "surface": "#F3F4F6",
+    "primary": "#2346C8",
+    "primaryTint1": "#E8ECFA",
+    "primaryTint2": "#BCC8F1",
+    "primaryTint3": "#7C93E2",
+    "flag": "#D62839",
+    "photo": "#D5D9E0",
+    "section": {
+      "01": {
+        "base": "#D9583A",
+        "tint": "#FBEAE4",
+        "on": "#FFFFFF"
+      },
+      "02": {
+        "base": "#2F5FA7",
+        "tint": "#E7EEF8",
+        "on": "#FFFFFF"
+      },
+      "03": {
+        "base": "#138A72",
+        "tint": "#E2F3EE",
+        "on": "#1A1D24"
+      },
+      "04": {
+        "base": "#7A55B0",
+        "tint": "#EFE9F7",
+        "on": "#FFFFFF"
+      },
+      "05": {
+        "base": "#B07D12",
+        "tint": "#F6EEDA",
+        "on": "#1A1D24"
+      }
+    }
+  },
+  "font": {
+    "family": "Noto Sans KR",
+    "fallback": "Inter",
+    "styles": {
+      "regular": "Regular",
+      "medium": "Medium",
+      "bold": "Bold"
+    }
+  },
+  "type": {
+    "cover": {
+      "size": 54,
+      "lineHeight": 62,
+      "style": "bold",
+      "tracking": -1.5
+    },
+    "display": {
+      "size": 40,
+      "lineHeight": 48,
+      "style": "bold",
+      "tracking": -1
+    },
+    "number": {
+      "size": 56,
+      "lineHeight": 58,
+      "style": "bold",
+      "tracking": -2
+    },
+    "h1": {
+      "size": 26,
+      "lineHeight": 34,
+      "style": "bold",
+      "tracking": -0.5
+    },
+    "h2": {
+      "size": 16,
+      "lineHeight": 22,
+      "style": "bold",
+      "tracking": -0.2
+    },
+    "h3": {
+      "size": 11.5,
+      "lineHeight": 16.5,
+      "style": "bold",
+      "tracking": 0
+    },
+    "lead": {
+      "size": 12,
+      "lineHeight": 19,
+      "style": "medium",
+      "tracking": -0.2
+    },
+    "body": {
+      "size": 10.5,
+      "lineHeight": 17,
+      "style": "regular",
+      "tracking": 0
+    },
+    "small": {
+      "size": 9.5,
+      "lineHeight": 15,
+      "style": "regular",
+      "tracking": 0
+    },
+    "smallBold": {
+      "size": 9.5,
+      "lineHeight": 15,
+      "style": "bold",
+      "tracking": 0
+    },
+    "table": {
+      "size": 9,
+      "lineHeight": 13.5,
+      "style": "regular",
+      "tracking": 0
+    },
+    "caption": {
+      "size": 8.5,
+      "lineHeight": 12.5,
+      "style": "regular",
+      "tracking": 0
+    },
+    "label": {
+      "size": 8,
+      "lineHeight": 11.5,
+      "style": "bold",
+      "tracking": 0.6
+    },
+    "quote": {
+      "size": 13.5,
+      "lineHeight": 21,
+      "style": "medium",
+      "tracking": -0.2
+    },
+    "divNumber": {
+      "size": 120,
+      "lineHeight": 120,
+      "style": "bold",
+      "tracking": -4
+    }
+  },
+  "space": {
+    "xxs": 4,
+    "xs": 8,
+    "sm": 12,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "xxl": 48
+  },
+  "radius": {
+    "card": 6,
+    "chip": 3
+  },
+  "stroke": {
+    "hair": 0.5,
+    "rule": 1,
+    "accent": 3
+  },
+  "table": {
+    "padX": 7,
+    "padY": 4.5,
+    "headFill": "surface",
+    "rule": "line"
+  },
+  "chart": {
+    "barHeight": 12,
+    "barGap": 7,
+    "labelWidth": 122
+  }
+}

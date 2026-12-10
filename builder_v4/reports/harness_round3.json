@@ -1,0 +1,39 @@
+{
+ "round": "3",
+ "at": "2026-12-10T21:04:53",
+ "cases": 31,
+ "sections": 5,
+ "scores": {
+  "1": 100.0,
+  "2": 100.0,
+  "3": 100.0,
+  "4": 100.0
+ },
+ "stats": {
+  "tool_total": 28,
+  "with_size": 31,
+  "metrics": 6,
+  "complete_cues": 7
+ },
+ "layout": {
+  "round": 3,
+  "source": "preview/index.html (mock Figma API + Noto Sans KR, keep-all)",
+  "pages": 49,
+  "closeMsg": "49개 프레임 생성 완료",
+  "errors": 0,
+  "overflow": 0,
+  "overlap": 0,
+  "pagesWithIssues": [],
+  "manual": [
+   "p02 앞단: 운영 4단계 없음, 3자 미팅 + 툴 환경 요약 1장 확인",
+   "p10 CASE 05: 헤드라인→한 문장→요약→② AS-IS(흰 판 볼드)→③ 배운 것 순서로 읽힘, 요약 라벨 줄바꿈 수정 후 확인",
+   "p45 툴 환경: 6개 환경 · 31건 쪽수 확인, 하단 1/3 여백(CD팀 판단)"
+  ]
+ },
+ "defects": {
+  "1": [],
+  "2": [],
+  "3": [],
+  "4": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "round": "2",
+ "at": "2026-12-10T21:02:49",
+ "cases": 31,
+ "sections": 5,
+ "scores": {
+  "1": 100.0,
+  "2": 96.0,
+  "3": 99.0,
+  "4": 100.0
+ },
+ "stats": {
+  "tool_total": 28,
+  "with_size": 31,
+  "metrics": 6,
+  "complete_cues": 7
+ },
+ "layout": {
+  "round": 2,
+  "source": "preview/index.html (mock Figma API + Noto Sans KR, keep-all)",
+  "pages": 49,
+  "closeMsg": "49개 프레임 생성 완료",
+  "errors": 0,
+  "overflow": 0,
+  "overlap": 0,
+  "pagesWithIssues": []
+ },
+ "defects": {
+  "1": [],
+  "2": [
+   "툴 환경 표 '목적별 멀티 LLM' 사례 목록이 사례별 '툴 환경' 칸 집계와 다름",
+   "툴 환경 표 '범용 생성형 AI (ChatGPT 등)' 사례 목록이 사례별 '툴 환경' 칸 집계와 다름"
+  ],
+  "3": [
+   "95자 넘는 문장 2개"
+  ],
+  "4": []
+ }
+}

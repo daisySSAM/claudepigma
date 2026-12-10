@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AX 사례집 v4 미리보기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #E9EBEF; --ink: #1A1D24; --muted: #6B7280; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; }
+  header { position: sticky; top: 0; z-index: 9; background: #fff; border-bottom: 1px solid #D5D9E0; padding: 10px 16px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  header b { font-size: 15px; }
+  #status { font-size: 13px; color: var(--muted); }
+  #status.ok { color: #138A72; } #status.bad { color: #D62839; }
+  #pages { display: flex; flex-wrap: wrap; gap: 24px; padding: 24px 16px; }
+  .wrap { display: flex; flex-direction: column; gap: 6px; }
+  .cap { font-size: 12px; color: var(--muted); }
+  .page { position: relative; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+  details { font-size: 12px; } pre { white-space: pre-wrap; max-height: 240px; overflow: auto; }
+</style>
+</head>
+<body>
+<header><b>AX 사례집 v4 빌더 미리보기</b><span id="status">빌드 중…</span>
+<details><summary>검사 상세</summary><pre id="detail"></pre></details></header>
+<div id="pages"></div>
+<script src="mock_figma.js"></script>
+<script>
+  window.addEventListener("built", () => {
+    const rep = window.__render(document.getElementById("pages"));
+    rep.closeMsg = window.__closeMsg;
+    window.__report = rep;
+    const st = document.getElementById("status");
+    st.textContent = `${rep.closeMsg} · 넘침 ${rep.overflow}건 · 겹침 ${rep.overlap}건`;
+    st.className = rep.overflow || rep.overlap ? "bad" : "ok";
+    document.getElementById("detail").textContent = rep.details.join("\n") || "문제 없음";
+  });
+  // 폰트가 준비된 뒤 code.js 실행(측정이 폰트에 의존)
+  (document.fonts ? document.fonts.load('700 12px "Noto Sans KR"').then(() => document.fonts.ready) : Promise.resolve())
+    .catch(() => {}).then(() => {
+      const s = document.createElement("script");
+      s.src = "../figma-plugin/code.js";
+      s.onerror = () => { document.getElementById("status").textContent = "code.js 로드 실패"; };
+      window.addEventListener("error", (e) => { window.__jsError = String(e.message); document.getElementById("status").textContent = "오류: " + e.message; document.getElementById("status").className = "bad"; });
+      document.body.appendChild(s);
+    });
+</script>
+</body>
+</html>
